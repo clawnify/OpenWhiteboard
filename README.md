@@ -2,6 +2,8 @@
 
 [![Deploy with Clawnify](https://app.clawnify.com/deploy-button.svg)](https://app.clawnify.com/deploy?repo=clawnify/OpenWhiteboard)
 
+Part of the [Clawnify v1 library](https://www.clawnify.com/v1/diagram-whiteboard?utm_source=github&utm_medium=readme&utm_campaign=OpenWhiteboard): working internal apps you add to your workspace and adapt to your business.
+
 A collaborative whiteboard with hand-drawn style for sketching diagrams, wireframes, flowcharts, and visual brainstorming. Built with **Excalidraw + Preact + Tailwind CSS + Hono + SQLite**. Deploys to Cloudflare Workers via [Clawnify](https://clawnify.com).
 
 ## Features
