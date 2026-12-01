@@ -1,0 +1,51 @@
+{
+  "shots": [
+    {
+      "name": "drawing",
+      "caption": "Open a drawing on an endless canvas, with shapes, arrows, text and freehand tools.",
+      "steps": [
+        { "click": { "text": "Client journey" }, "seconds": 3 }
+      ]
+    },
+    {
+      "name": "style",
+      "caption": "Select any shape or label to change its colour, font, size, opacity and layer.",
+      "steps": [
+        { "click": { "text": "Client journey" }, "seconds": 3 },
+        { "click": { "selector": "canvas.interactive" }, "seconds": 1.2 },
+        { "click": { "selector": "button[aria-label=\"#e03131\"],button[title=\"#e03131\"]" }, "seconds": 1.2 },
+        { "click": { "selector": "label[title^=\"Very large\"]" }, "seconds": 1.5 }
+      ]
+    },
+    {
+      "name": "export",
+      "caption": "Export a drawing as PNG or SVG, with or without its background, at up to 3x scale.",
+      "steps": [
+        { "click": { "text": "Client journey" }, "seconds": 3 },
+        { "click": { "selector": "button.main-menu-trigger" }, "seconds": 1 },
+        { "click": { "text": "Export image" }, "seconds": 2 }
+      ]
+    },
+    {
+      "name": "present",
+      "caption": "Present hides the tools and shows only the drawing.",
+      "steps": [
+        { "click": { "text": "Client journey" }, "seconds": 3 },
+        { "click": { "text": "Present" }, "seconds": 2.5 }
+      ]
+    },
+    {
+      "name": "whiteboard-video",
+      "caption": "Open the client journey, turn the Plan label red and extra large, then present it.",
+      "alt": "A recording of OpenWhiteboard: the cursor opens the Client journey drawing, selects the Plan label, picks red and the extra large font size, then clicks Present, which hides the tools.",
+      "video": true,
+      "steps": [
+        { "click": { "text": "Client journey" }, "seconds": 2 },
+        { "click": { "selector": "canvas.interactive" }, "seconds": 1.2 },
+        { "click": { "selector": "button[aria-label=\"#e03131\"],button[title=\"#e03131\"]" }, "seconds": 1.2 },
+        { "click": { "selector": "label[title^=\"Very large\"]" }, "seconds": 1.6 },
+        { "click": { "text": "Present" }, "seconds": 2.2 }
+      ]
+    }
+  ]
+}
